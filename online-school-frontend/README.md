@@ -160,3 +160,8 @@ Make sure to update the API base URL for production deployment.
 ## License
 
 This project is part of the Online School Management System.
+
+
+## Lecture Note
+
+This lab was completed as part of the Git and GitHub Foundations lecture
